@@ -1,0 +1,79 @@
+%-------------------------
+% Resume in Latex - Optimized for Readability
+% Optimized for ATS & Indian Internship Market
+% Author : Kuldeep Chanv
+%------------------------
+
+\documentclass[letterpaper,11.5pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins for better readability
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}      % Changed from -.4in to -.5in
+\addtolength{\textheight}{1.1in}     % Changed from 0.9in to 1.1in
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - more breathing room
+\titleformat{\section}{
+  \vspace{-3pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-3pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands
+\begin{document}
+\input{custom-commands}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\input{src/heading}
+
+%-----------OBJECTIVE-----------%
+   \input{src/objective}
+
+%-----------SKILLS-----------%
+\input{src/skills.tex}
+
+%-----------PROJECTS-----------%
+\input{src/projects}
+
+%-----------EDUCATION-----------%
+\input{src/education.tex}
+
+%-----------ACHIEVEMENTS & CERTIFICATIONS-----------%
+\input{src/experience.tex}
+
+%-------------------------------------------%
+\end{document}
